@@ -1,9 +1,9 @@
 Übersichtsseite für die Frontend-REST-API XQueries
 
 ### Inhalt
-* [[User|Frontend REST API XQueries#XQueries für den User]]
-* [[Device|Frontend REST API XQueries#XQueries für die Devices]]
-* [[Zone|Frontend REST API XQueries#XQueries für die Zones]]
+* [[User|Frontend REST API XQueries#xqueries für den user]]
+* [[Device|Frontend REST API XQueries#xqueries für die devices]]
+* [[Zone|Frontend REST API XQueries#xqueries für die zones]]
 
 ### XQueries für den User
 #### createUser
